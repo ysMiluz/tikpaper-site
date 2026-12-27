@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 165" fill="none">
+  <defs>
+    <linearGradient id="a" x2=".9" y2=".55"><stop stop-color="#dacdff"/><stop offset="1" stop-color="#ebe4ff"/></linearGradient>
+    <linearGradient id="b" x2="1" y2="1"><stop stop-color="#a780ff"/><stop offset="1" stop-color="#5932c3"/></linearGradient>
+    <pattern id="dot" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".9" fill="#956fe4" opacity=".35"/></pattern>
+    <g id="token"><rect x="-19" y="-13" width="38" height="31" rx="8" fill="#c2abf6"/><rect x="-19" y="-17" width="38" height="31" rx="8" fill="#fff"/><path d="M-9 -4h18M-9 3h11" stroke="#936edd" stroke-width="3" stroke-linecap="round"/></g>
+  </defs>
+  <path fill="url(#a)" d="M0 0h400v165H0z"/><path fill="url(#dot)" d="M0 0h400v165H0z"/>
+  <g transform="rotate(-8 200 80)">
+    <g stroke-width="1.7" stroke="#9373e1"><path d="M75 109Q75 -22 201 94M140 106Q205 -52 270 111M75 105Q200 -68 335 106M205 105Q335 -40 335 105"/><path stroke-width="3.5" stroke="#7550ce" d="M140 108Q81 47 75 102M140 106Q165 37 205 106M205 105Q239 42 270 107M335 110Q300 44 270 106"/></g>
+    <circle cx="205" cy="19" r="6" fill="#ffb142"/><circle cx="285" cy="38" r="4" fill="#fff"/>
+    <use href="#token" x="75" y="110"/><use href="#token" x="140" y="110"/><use href="#token" x="270" y="110"/><use href="#token" x="335" y="110"/>
+    <rect x="181" y="93" width="48" height="41" rx="11" fill="#5733b9"/><rect x="181" y="88" width="48" height="41" rx="11" fill="url(#b)"/><path d="M205 94q2 12 14 14q-12 2-14 14q-2-12-14-14q12-2 14-14Z" fill="#fff"/>
+  </g>
+</svg>
